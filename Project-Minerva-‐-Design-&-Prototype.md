@@ -94,6 +94,7 @@ This feature would create unforgettable learning moments:
 For your primary schooler: Minerva: "You asked how a caterpillar becomes a butterfly. It's a process called metamorphosis. Let me show you." Projection: A beautiful, time-lapse animation of a chrysalis wiggling and a butterfly emerging is projected onto the wall next to her bed. For your secondary schooler: Minerva: "Visualising how tectonic plates move can be difficult from a book. Let's look at a model together." Projection: A clear, simple animation of continental drift appears on the wall above his desk, with labels appearing as Minerva explains them. For the family on a Friday night: Minerva: "You've all been curious about the Northern Lights. Would you like to see them?" Projection: A stunning, high-resolution video of the aurora borealis fills the living room wall, creating an immersive, shared experience. By hiding the projector, we turn a piece of hardware into a moment of surprise and delight. It adds an incredibly powerful capability without sacrificing the calm, minimalist aesthetic of the "Thinking Stone."
 
 ###  🖼️ 6. Visual Mockup
+Refer to files uploaded in the repository for visual mockup of device design & a small working model video
 
 ### ⚙️ 7. Core Feature Set: The Learning Companion
 The child's primary interface with the system, designed to be engaging, supportive, and effective.
