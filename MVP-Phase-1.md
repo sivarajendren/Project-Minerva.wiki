@@ -1,5 +1,5 @@
 ### Week 1: Taming the Brain (The AI Core)
-(September 1st - September 7th)
+
 🎯 Goal: To validate that the Llama 3 8B model can be reliably prompted to perform the core Socratic tutoring and summarization tasks of Minerva.
 ✅ Key Tasks (Approx. 4 hours):
 (1 hour) Environment Setup: Go to Google Colab, create a new notebook, and enable the T4 GPU hardware accelerator. Install the necessary libraries (transformers, torch, etc.).
@@ -11,7 +11,7 @@ Summarise a hypothetical learning session accurately.
 🏁 Milestone: A documented "Master Prompt" that successfully and reliably makes the Llama 3 8B model behave like the Minerva AI persona in Google Colab.
 
 ### Week 2: Building the Sanctuary (Cloud Environment & Memory)
-(September 8th - September 14th)
+
 🎯 Goal: To set up our dedicated cloud server and create the foundational "memory" system for the Evolving Learning Map.
 ✅ Key Tasks (Approx. 4 hours):
 (1 hour) Cloud Setup: Activate your Google Cloud Free Trial. Create a new Compute Engine virtual machine with a GPU (e.g., an NVIDIA L4).
@@ -20,7 +20,7 @@ Summarise a hypothetical learning session accurately.
 🏁 Milestone: A running Google Cloud server with the Llama 3 model served via Ollama, and a Python script capable of reading/writing a session summary to a JSON file.
 
 ### Week 3: The Mission Control (Parents' Portal Interface)
-(September 15th - September 21st)
+
 🎯 Goal: To build the front-end user interface for the Parents' Portal.
 ✅ Key Tasks (Approx. 4 hours):
 (1 hour) Install the Portal Hub: Install Home Assistant on the Google Cloud server using Docker. Configure it and set up a secure admin login.
@@ -29,7 +29,7 @@ Summarise a hypothetical learning session accurately.
 🏁 Milestone: A functional Home Assistant dashboard, accessible via a web browser with a secure login. The dashboard will contain the user interface for the Parents' Portal, including a text box and a button for asking questions.
 
 ### Week 4: Connecting the Pieces & Final Polish
-(September 22nd - September 28th)
+
 🎯 Goal: To create the final integration that allows the Parents' Portal to communicate with the Minerva AI and its memory, creating a fully working loop.
 ✅ Key Tasks (Approx. 4 hours):
 (2 hours) The Core Integration: Write a script (using Home Assistant's "Pyscript" or "Command Line" integrations) that is triggered when the "Ask" button is pressed. This script will:
