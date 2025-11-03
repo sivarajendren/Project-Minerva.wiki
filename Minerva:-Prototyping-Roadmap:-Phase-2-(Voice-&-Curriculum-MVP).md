@@ -6,7 +6,7 @@ To transition the Minerva system from a text-only interface to a fully functiona
 (1) Voice Interface: Implement a local Speech-to-Text (STT) and Text-to-Speech (TTS) pipeline and integrate it with the Llama 3 LLM and Home Assistant.
 (2) Curriculum Awareness: Ingest and test a core UK National Curriculum subset (e.g., Key Stage 2 Mathematics) into the ChromaDB vector store for RAG (Retrieval Augmented Generation).
 
-### Week 3: Giving Minerva a Voice (Voice I/O Pipeline)
+### Week 5: Giving Minerva a Voice (Voice I/O Pipeline)
 
 Goal:
 To create a fully local, responsive, and low-latency voice interface pipeline for the child's interaction. This directly addresses the Phase 1 goal to move from a text-only interface to a voice-enabled one.
@@ -18,7 +18,7 @@ Key Tasks (Approx. 8 hours):
 Milestone:
 A documented, end-to-end, sub-5-second latency voice pipeline where the child can speak a complex question and Minerva responds verbally using the Socratic method, confirming the Core AI from Phase 1 is now voice-enabled.
 
-### Week 4: The Curriculum Injection (Knowledge Base Integration)
+### Week 6: The Curriculum Injection (Knowledge Base Integration)
 
 Goal:
 To successfully load a critical mass of UK National Curriculum content into the local ChromaDB to enable Minerva's core Curriculum Awareness feature.
